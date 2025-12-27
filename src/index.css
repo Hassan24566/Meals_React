@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.backgoundHome{
+    background-color: #F4F2EE;
+    
+}
+.cursive {
+    font-family: cursive;
+}
+.Pacifico{
+    font-family: "Pacifico", cursive;
+}
